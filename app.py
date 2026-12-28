@@ -59,7 +59,7 @@ def calc_snr(clean, est):
     return 10.0 * np.log10((np.sum(clean**2) + 1e-10) / (np.sum(noise**2) + 1e-10))
 
 st.title("🌋 AI Microearthquake Denoiser (1D U-Net)")
-st.write("Real IRIS seismic waveforms pe urban/traffic noise remove karke faint microearthquakes extract karta hai.")
+st.write("Deep learning 1D U-Net model to suppress urban and ambient noise from real IRIS seismic waveforms and extract faint microearthquakes.")
 
 model = load_model()
 X_val = np.load("X_val.npy")
