@@ -1,0 +1,7 @@
+obspy
+numpy
+scipy
+matplotlib
+torch
+streamlit
+pandas
