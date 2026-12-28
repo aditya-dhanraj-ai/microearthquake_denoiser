@@ -50,7 +50,7 @@ class UNet1D(nn.Module):
 @st.cache_resource
 def load_model():
     m = UNet1D()
-    m.load_state_dict(torch.load("models/unet_denoiser.pth", map_location="cpu"))
+    m.load_state_dict(torch.load("unet_denoiser.pth", map_location="cpu"))
     m.eval()
     return m
 
@@ -62,8 +62,8 @@ st.title("🌋 AI Microearthquake Denoiser (1D U-Net)")
 st.write("Real IRIS seismic waveforms pe urban/traffic noise remove karke faint microearthquakes extract karta hai.")
 
 model = load_model()
-X_val = np.load("data/X_val.npy")
-Y_val = np.load("data/Y_val.npy")
+X_val = np.load("X_val.npy")
+Y_val = np.load("Y_val.npy")
 
 sample_idx = st.slider("Validation Trace Index", 0, len(X_val)-1, 0)
 extra_noise = st.slider("Extra Ambient Noise Level", 0.0, 0.5, 0.0, 0.05)
@@ -90,7 +90,6 @@ ax.plot(clean, color="green", alpha=0.5, linestyle="--", label="Clean Ground Tru
 ax.legend()
 ax.set_title("Waveform Comparison")
 st.pyplot(fig)
-
 
 f_in, t_in, S_in = signal.spectrogram(noisy, fs=100)
 f_out, t_out, S_out = signal.spectrogram(denoised, fs=100)
