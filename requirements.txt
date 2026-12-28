@@ -1,7 +1,5 @@
-obspy
+streamlit
+torch
 numpy
 scipy
 matplotlib
-torch
-streamlit
-pandas
