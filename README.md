@@ -7,6 +7,7 @@
 
 🔗 **Live Demo (Streamlit):** [Launch Web App](https://microearthquakedenoiser-fqekuzuhawwanshsbqcyuo.streamlit.app/)
 *(Note: On free Streamlit Cloud, the app may enter sleep mode after inactivity—simply open the link and click "Yes, get this app back up!" to wake it.)*
+[![DOI](https://zenodo.org)](https://doi.org)
 
 ---
 
