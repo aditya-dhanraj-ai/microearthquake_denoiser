@@ -11,7 +11,7 @@
 
 ---
 
-📜**Zenodo research paper**[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org)]
 
 ## 📌 Overview
 End-to-end deep learning pipeline to remove urban, traffic, and wind noise from seismic waveforms and recover faint microearthquakes using **real IRIS FDSN waveforms**.
