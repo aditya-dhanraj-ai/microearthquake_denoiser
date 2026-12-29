@@ -11,7 +11,7 @@
 
 ---
 
-📄 **Research Preprint (Zenodo):** [10.5281/zenodo.25760324](https://doi.org)
+📄 **Research Preprint (Zenodo):** [10.5281/zenodo.25760324](https://doi.org/10.5281/zenodo.25760324)
 
 
 
