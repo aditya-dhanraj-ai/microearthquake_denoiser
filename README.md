@@ -11,7 +11,7 @@
 
 ---
 
-📄 **Research Preprint:** [![DOI](https://zenodo.org)](https://doi.org)
+📄 **Research Preprint:** [![DOI](https://zenodo.org/records/25760324)](https://doi.org)
 
 
 ## 📌 Overview
