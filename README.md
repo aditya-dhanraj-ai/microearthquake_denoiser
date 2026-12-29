@@ -6,7 +6,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-red)
 
 🔗 **Live Demo (Streamlit):** [Launch Web App](https://microearthquakedenoiser-fqekuzuhawwanshsbqcyuo.streamlit.app/)
-*(Note: Free Streamlit Cloud app inactive rehne par sleep mode me ja sakta hai — link khol kar "Yes, get this app back up!" par click karein.)*
+*(Note: On free Streamlit Cloud, the app may enter sleep mode after inactivity—simply open the link and click "Yes, get this app back up!" to wake it.)*
 
 ---
 
